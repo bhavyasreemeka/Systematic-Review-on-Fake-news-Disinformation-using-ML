@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build outputs
+dist/
+build/
+*.class
+*.jar
+*.war
+target/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.venv
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Model files
+*.pkl
+*.h5
+*.hdf5
+models/saved/
+
+# Data
+data/*.csv
+data/*.json
+!data/.gitkeep
+
+# Spring Boot
+.mvn/
+mvnw
+mvnw.cmd
+
